@@ -1,0 +1,7 @@
+*.o
+*.exe
+/lab3
+/frame.bmp
+/window
+
+/checks
